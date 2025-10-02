@@ -86,7 +86,7 @@ def qdrant_search_tool(
     
     # Search
     results = client.search(
-        collection_name="medical_rag",
+        collection_name="medical_rag_2",
         query_vector=query_embedding,
         query_filter=filters,
         limit=limit
